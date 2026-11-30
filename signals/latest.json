@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T18:06:44+00:00",
-  "count": 10,
+  "generated_at": "2026-11-30T22:43:20+00:00",
+  "count": 8,
   "signals": [
     {
       "ticker": "TEN",
@@ -11,26 +11,6 @@
       "value": 853966.0000000001,
       "price": 42.5,
       "score": 0.730227102102102
-    },
-    {
-      "ticker": "BH",
-      "company": "Biglari Holdings Inc.",
-      "insider": "BIGLARI, SARDAR",
-      "title": "Chairman and CEO",
-      "filed": "2026-11-23",
-      "value": 2914380.36,
-      "price": 363.9800109863281,
-      "score": 0.7259395947879791
-    },
-    {
-      "ticker": "ADTN",
-      "company": "ADTRAN Holdings, Inc.",
-      "insider": "STANTON THOMAS R",
-      "title": "Chairman & CEO",
-      "filed": "2026-11-23",
-      "value": 171920.0,
-      "price": 4.289999961853027,
-      "score": 0.7117873013481961
     },
     {
       "ticker": "MTDR",
@@ -53,6 +33,16 @@
       "score": 0.6844969969969968
     },
     {
+      "ticker": "API",
+      "company": "Agora, Inc.",
+      "insider": "Zhao Bin",
+      "title": "Chief Executive Officer",
+      "filed": "2026-11-27",
+      "value": 116050.5928,
+      "price": 3.1700000762939453,
+      "score": 0.6785164835164834
+    },
+    {
       "ticker": "RNA",
       "company": "Atrium Therapeutics, Inc.",
       "insider": "Winslow Brendan R.",
@@ -63,16 +53,6 @@
       "score": 0.6767642642642643
     },
     {
-      "ticker": "API",
-      "company": "Agora, Inc.",
-      "insider": "Zhao Bin",
-      "title": "Chief Executive Officer",
-      "filed": "2026-11-27",
-      "value": 116050.5928,
-      "price": 3.1700000762939453,
-      "score": 0.6702816492450637
-    },
-    {
       "ticker": "GLXY",
       "company": "Galaxy Digital Inc.",
       "insider": "Paquette Anthony",
@@ -80,7 +60,7 @@
       "filed": "2026-11-25",
       "value": 268450.0,
       "price": 11.5600004196167,
-      "score": 0.6303237497794796
+      "score": 0.6340274534831833
     },
     {
       "ticker": "AVEX",
