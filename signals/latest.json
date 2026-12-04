@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T11:49:45+00:00",
-  "count": 12,
+  "generated_at": "2026-12-04T18:25:44+00:00",
+  "count": 13,
   "signals": [
     {
       "ticker": "UMAC",
@@ -10,37 +10,17 @@
       "filed": "2026-12-01",
       "value": 991590.0000000001,
       "price": 9.979999542236328,
-      "score": 0.8762602040816326
+      "score": 0.8694144518272426
     },
     {
-      "ticker": "FIVN",
-      "company": "Five9, Inc.",
-      "insider": "Mathradas Amit",
+      "ticker": "KRT",
+      "company": "Karat Packaging Inc.",
+      "insider": "Yu Alan",
       "title": "Chief Executive Officer",
-      "filed": "2026-11-30",
-      "value": 1495022.41,
-      "price": 23.579999923706055,
-      "score": 0.7962980030721966
-    },
-    {
-      "ticker": "TEAM",
-      "company": "Atlassian Corp",
-      "insider": "Cannon-Brookes Michael",
-      "title": "CEO, Co-Founder",
-      "filed": "2026-12-02",
-      "value": 626976.9456,
-      "price": 146.1300048828125,
-      "score": 0.7716734085586545
-    },
-    {
-      "ticker": "CRML",
-      "company": "Critical Metals Corp.",
-      "insider": "Sage Antony William Paul",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-01",
-      "value": 391230.3,
-      "price": 3.009999990463257,
-      "score": 0.765591836734694
+      "filed": "2026-12-03",
+      "value": 721890.335,
+      "price": 35.06999969482422,
+      "score": 0.8084147574123989
     },
     {
       "ticker": "RELY",
@@ -50,7 +30,17 @@
       "filed": "2026-11-30",
       "value": 1089000.0,
       "price": 22.399999618530273,
-      "score": 0.7502585765488992
+      "score": 0.7580867128154863
+    },
+    {
+      "ticker": "CRML",
+      "company": "Critical Metals Corp.",
+      "insider": "Sage Antony William Paul",
+      "title": "Chief Executive Officer",
+      "filed": "2026-12-01",
+      "value": 391230.3,
+      "price": 3.009999990463257,
+      "score": 0.757344835397161
     },
     {
       "ticker": "MTDR",
@@ -60,37 +50,27 @@
       "filed": "2026-12-02",
       "value": 115066.29999999999,
       "price": 50.66999816894531,
-      "score": 0.6999222908239301
+      "score": 0.7114678030303031
     },
     {
-      "ticker": "API",
-      "company": "Agora, Inc.",
-      "insider": "Zhao Bin",
+      "ticker": "TEAM",
+      "company": "Atlassian Corp",
+      "insider": "Cannon-Brookes Michael",
+      "title": "CEO, Co-Founder",
+      "filed": "2026-12-03",
+      "value": 145506.2,
+      "price": 144.77000427246094,
+      "score": 0.6884734790142472
+    },
+    {
+      "ticker": "CGON",
+      "company": "CG Oncology, Inc.",
+      "insider": "Kuan Arthur",
       "title": "Chief Executive Officer",
-      "filed": "2026-11-30",
-      "value": 133216.3935,
-      "price": 3.4100000858306885,
-      "score": 0.6733768561187916
-    },
-    {
-      "ticker": "BH",
-      "company": "Biglari Holdings Inc.",
-      "insider": "BIGLARI, SARDAR",
-      "title": "Chairman and CEO",
-      "filed": "2026-11-30",
-      "value": 115590.40000000001,
-      "price": 373.82000732421875,
-      "score": 0.6221044546850999
-    },
-    {
-      "ticker": "BBCI",
-      "company": "Bradbury Capital Inc.",
-      "insider": "LOO SEE YUEN",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-02",
-      "value": 157950.0,
-      "price": 3.380000114440918,
-      "score": 0.6188524590163934
+      "filed": "2026-12-03",
+      "value": 1706399.9999999998,
+      "price": 85.69000244140625,
+      "score": 0.6696753465537157
     },
     {
       "ticker": "FCPT",
@@ -100,17 +80,37 @@
       "filed": "2026-12-02",
       "value": 150000.7426,
       "price": 22.920000076293945,
-      "score": 0.6091952309985097
+      "score": 0.6329261363636364
     },
     {
-      "ticker": "BANC",
-      "company": "BANC OF CALIFORNIA, INC.",
-      "insider": "Kauder Joseph",
-      "title": "CHIEF FINANCIAL OFFICER",
-      "filed": "2026-12-01",
-      "value": 100030.40000000001,
-      "price": 16.799999237060547,
-      "score": 0.5779744897959184
+      "ticker": "BBCI",
+      "company": "Bradbury Capital Inc.",
+      "insider": "LOO SEE YUEN",
+      "title": "Chief Executive Officer",
+      "filed": "2026-12-02",
+      "value": 157950.0,
+      "price": 3.380000114440918,
+      "score": 0.6328124999999999
+    },
+    {
+      "ticker": "BH",
+      "company": "Biglari Holdings Inc.",
+      "insider": "BIGLARI, SARDAR",
+      "title": "Chairman and CEO",
+      "filed": "2026-11-30",
+      "value": 115590.40000000001,
+      "price": 373.82000732421875,
+      "score": 0.6290536939475618
+    },
+    {
+      "ticker": "API",
+      "company": "Agora, Inc.",
+      "insider": "Zhao Bin",
+      "title": "Chief Executive Officer",
+      "filed": "2026-12-03",
+      "value": 133789.0,
+      "price": 3.3299999237060547,
+      "score": 0.6219231324605313
     },
     {
       "ticker": "PFLT",
@@ -120,7 +120,17 @@
       "filed": "2026-12-02",
       "value": 132144.0,
       "price": 6.570000171661377,
-      "score": 0.5666808601234831
+      "score": 0.5863226010101009
+    },
+    {
+      "ticker": "BANC",
+      "company": "BANC OF CALIFORNIA, INC.",
+      "insider": "Kauder Joseph",
+      "title": "CHIEF FINANCIAL OFFICER",
+      "filed": "2026-12-01",
+      "value": 100030.40000000001,
+      "price": 16.799999237060547,
+      "score": 0.5623319993959529
     }
   ]
 }
