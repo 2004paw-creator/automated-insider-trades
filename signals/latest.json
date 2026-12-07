@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T18:26:10+00:00",
-  "count": 12,
+  "generated_at": "2026-12-07T23:18:35+00:00",
+  "count": 11,
   "signals": [
     {
       "ticker": "UMAC",
@@ -81,16 +81,6 @@
       "value": 157950.0,
       "price": 3.380000114440918,
       "score": 0.6351190476190476
-    },
-    {
-      "ticker": "BH",
-      "company": "Biglari Holdings Inc.",
-      "insider": "BIGLARI, SARDAR",
-      "title": "Chairman and CEO",
-      "filed": "2026-11-30",
-      "value": 115590.40000000001,
-      "price": 373.82000732421875,
-      "score": 0.634292755563764
     },
     {
       "ticker": "FCPT",
