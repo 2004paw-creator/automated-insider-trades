@@ -1,17 +1,7 @@
 {
-  "generated_at": "2026-12-07T23:18:35+00:00",
-  "count": 11,
+  "generated_at": "2026-12-08T21:44:58+00:00",
+  "count": 8,
   "signals": [
-    {
-      "ticker": "UMAC",
-      "company": "Unusual Machines, Inc.",
-      "insider": "Evans Allan Thomas",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-01",
-      "value": 991590.0000000001,
-      "price": 9.979999542236328,
-      "score": 0.8745352564102564
-    },
     {
       "ticker": "KRT",
       "company": "Karat Packaging Inc.",
@@ -31,16 +21,6 @@
       "value": 225555.84,
       "price": 142.3300018310547,
       "score": 0.7760579231692676
-    },
-    {
-      "ticker": "CRML",
-      "company": "Critical Metals Corp.",
-      "insider": "Sage Antony William Paul",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-01",
-      "value": 391230.3,
-      "price": 3.009999990463257,
-      "score": 0.7534134615384616
     },
     {
       "ticker": "MTDR",
@@ -101,16 +81,6 @@
       "value": 103600.0,
       "price": 20.610000610351562,
       "score": 0.6251375550220087
-    },
-    {
-      "ticker": "BANC",
-      "company": "BANC OF CALIFORNIA, INC.",
-      "insider": "Kauder Joseph",
-      "title": "CHIEF FINANCIAL OFFICER",
-      "filed": "2026-12-01",
-      "value": 100030.40000000001,
-      "price": 16.799999237060547,
-      "score": 0.5526442307692307
     }
   ]
 }
