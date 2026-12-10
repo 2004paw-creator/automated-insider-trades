@@ -1,17 +1,7 @@
 {
-  "generated_at": "2026-12-08T21:44:58+00:00",
-  "count": 8,
+  "generated_at": "2026-12-10T00:07:13+00:00",
+  "count": 2,
   "signals": [
-    {
-      "ticker": "KRT",
-      "company": "Karat Packaging Inc.",
-      "insider": "Yu Alan",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-03",
-      "value": 721890.335,
-      "price": 35.06999969482422,
-      "score": 0.8009302325581394
-    },
     {
       "ticker": "TEAM",
       "company": "Atlassian Corp",
@@ -20,57 +10,7 @@
       "filed": "2026-12-04",
       "value": 225555.84,
       "price": 142.3300018310547,
-      "score": 0.7760579231692676
-    },
-    {
-      "ticker": "MTDR",
-      "company": "Matador Resources Co",
-      "insider": "Foran Joseph Wm",
-      "title": "Chairman and CEO",
-      "filed": "2026-12-02",
-      "value": 115066.29999999999,
-      "price": 50.66999816894531,
-      "score": 0.7129193175245807
-    },
-    {
-      "ticker": "CGON",
-      "company": "CG Oncology, Inc.",
-      "insider": "Kuan Arthur",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-03",
-      "value": 1706399.9999999998,
-      "price": 85.69000244140625,
-      "score": 0.6711329755515801
-    },
-    {
-      "ticker": "API",
-      "company": "Agora, Inc.",
-      "insider": "Zhao Bin",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-03",
-      "value": 133789.0,
-      "price": 3.3299999237060547,
-      "score": 0.64343669250646
-    },
-    {
-      "ticker": "BBCI",
-      "company": "Bradbury Capital Inc.",
-      "insider": "LOO SEE YUEN",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-02",
-      "value": 157950.0,
-      "price": 3.380000114440918,
-      "score": 0.6351190476190476
-    },
-    {
-      "ticker": "FCPT",
-      "company": "Four Corners Property Trust, Inc.",
-      "insider": "Lenehan William H",
-      "title": "President and CEO",
-      "filed": "2026-12-02",
-      "value": 150000.7426,
-      "price": 22.920000076293945,
-      "score": 0.6333309234625024
+      "score": 0.6698079231692676
     },
     {
       "ticker": "NBBK",
@@ -80,7 +20,7 @@
       "filed": "2026-12-04",
       "value": 103600.0,
       "price": 20.610000610351562,
-      "score": 0.6251375550220087
+      "score": 0.5688875550220088
     }
   ]
 }
