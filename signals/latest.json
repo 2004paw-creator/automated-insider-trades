@@ -1,26 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:07:13+00:00",
-  "count": 2,
-  "signals": [
-    {
-      "ticker": "TEAM",
-      "company": "Atlassian Corp",
-      "insider": "Cannon-Brookes Michael",
-      "title": "CEO, Co-Founder",
-      "filed": "2026-12-04",
-      "value": 225555.84,
-      "price": 142.3300018310547,
-      "score": 0.6698079231692676
-    },
-    {
-      "ticker": "NBBK",
-      "company": "NB Bancorp, Inc.",
-      "insider": "CAMPANELLI JOSEPH P",
-      "title": "President & CEO",
-      "filed": "2026-12-04",
-      "value": 103600.0,
-      "price": 20.610000610351562,
-      "score": 0.5688875550220088
-    }
-  ]
+  "generated_at": "2026-12-11T02:33:50+00:00",
+  "count": 0,
+  "signals": []
 }
