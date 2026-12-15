@@ -1,5 +1,86 @@
 {
-  "generated_at": "2026-12-14T00:50:17+00:00",
-  "count": 0,
-  "signals": []
+  "generated_at": "2026-12-15T06:59:32+00:00",
+  "count": 8,
+  "signals": [
+    {
+      "ticker": "SF",
+      "company": "STIFEL FINANCIAL CORP",
+      "insider": "KRUSZEWSKI RONALD J",
+      "title": "Chief Executive Officer",
+      "filed": "2026-12-11",
+      "value": 1000000.0,
+      "price": 62.5099983215332,
+      "score": 0.6764784946236558
+    },
+    {
+      "ticker": "BULL",
+      "company": "Webull Corp",
+      "insider": "Wang Anquan",
+      "title": "Chief Executive Officer",
+      "filed": "2026-12-09",
+      "value": 777500.0,
+      "price": 3.9800000190734863,
+      "score": 0.6597492990268843
+    },
+    {
+      "ticker": "BKV",
+      "company": "BKV Corp",
+      "insider": "Kalnin Christopher P",
+      "title": "Chief Executive Officer",
+      "filed": "2026-12-10",
+      "value": 501108.36000000004,
+      "price": 11.510000228881836,
+      "score": 0.646474358974359
+    },
+    {
+      "ticker": "DEI",
+      "company": "Douglas Emmett Inc",
+      "insider": "Kaplan Jordan L",
+      "title": "Chairman and CEO",
+      "filed": "2026-12-09",
+      "value": 999735.0000000001,
+      "price": 9.140000343322754,
+      "score": 0.6448705261421738
+    },
+    {
+      "ticker": "CAL",
+      "company": "CALERES INC",
+      "insider": "Schmidt John W",
+      "title": "President & CEO, Caleres",
+      "filed": "2026-12-10",
+      "value": 166189.59000000003,
+      "price": 8.890000343322754,
+      "score": 0.6340384615384614
+    },
+    {
+      "ticker": "BORR",
+      "company": "Borr Drilling Ltd",
+      "insider": "Vaaler Magnus",
+      "title": "Chief Financial Officer",
+      "filed": "2026-12-11",
+      "value": 913000.0,
+      "price": 4.28000020980835,
+      "score": 0.5705706256109481
+    },
+    {
+      "ticker": "BBW",
+      "company": "BUILD-A-BEAR WORKSHOP INC",
+      "insider": "Hurt J. Christopher",
+      "title": "Chief Executive Officer",
+      "filed": "2026-12-09",
+      "value": 243368.4,
+      "price": 20.170000076293945,
+      "score": 0.5540865358183518
+    },
+    {
+      "ticker": "LUMN",
+      "company": "Lumen Technologies, Inc.",
+      "insider": "Johnson Kathleen E",
+      "title": "Chief Executive Officer",
+      "filed": "2026-12-09",
+      "value": 201210.24,
+      "price": 4.269999980926514,
+      "score": 0.5373324536807961
+    }
+  ]
 }

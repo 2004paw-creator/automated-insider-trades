@@ -2,11 +2,11 @@
   "2026": {
     "closed": false,
     "current": {
-      "as_of": "2026-12-14",
-      "n_active": 49,
+      "as_of": "2026-12-15",
+      "n_active": 50,
       "n_pending": 0,
-      "book_return": -0.157025,
-      "spy_return": -0.082637
+      "book_return": -0.16684,
+      "spy_return": -0.092947
     },
     "history": [
       {
@@ -836,6 +836,12 @@
         "book": -0.157025,
         "spy": -0.082637,
         "n": 49
+      },
+      {
+        "date": "2026-12-15",
+        "book": -0.16684,
+        "spy": -0.092947,
+        "n": 50
       }
     ],
     "final": null
