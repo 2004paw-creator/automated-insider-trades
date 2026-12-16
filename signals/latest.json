@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-15T06:59:32+00:00",
-  "count": 8,
+  "generated_at": "2026-12-16T04:44:37+00:00",
+  "count": 7,
   "signals": [
+    {
+      "ticker": "TEAM",
+      "company": "Atlassian Corp",
+      "insider": "Cannon-Brookes Michael",
+      "title": "CEO, Co-Founder",
+      "filed": "2026-12-15",
+      "value": 596319.6578,
+      "price": 124.12000274658203,
+      "score": 0.6812548151001541
+    },
     {
       "ticker": "SF",
       "company": "STIFEL FINANCIAL CORP",
@@ -10,17 +20,27 @@
       "filed": "2026-12-11",
       "value": 1000000.0,
       "price": 62.5099983215332,
-      "score": 0.6764784946236558
+      "score": 0.6760244952002648
     },
     {
-      "ticker": "BULL",
-      "company": "Webull Corp",
-      "insider": "Wang Anquan",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-09",
-      "value": 777500.0,
-      "price": 3.9800000190734863,
-      "score": 0.6597492990268843
+      "ticker": "AOMC",
+      "company": "ODYSSEY MARINE EXPLORATION INC",
+      "insider": "Justh Mark B",
+      "title": "CEO",
+      "filed": "2026-12-15",
+      "value": 124773.2,
+      "price": 7.019999980926514,
+      "score": 0.6576511941448382
+    },
+    {
+      "ticker": "CLF",
+      "company": "CLEVELAND-CLIFFS INC.",
+      "insider": "Goncalves Celso L Jr",
+      "title": "President and CFO",
+      "filed": "2026-12-10",
+      "value": 1104040.0,
+      "price": 10.84000015258789,
+      "score": 0.6539452495974235
     },
     {
       "ticker": "BKV",
@@ -30,17 +50,7 @@
       "filed": "2026-12-10",
       "value": 501108.36000000004,
       "price": 11.510000228881836,
-      "score": 0.646474358974359
-    },
-    {
-      "ticker": "DEI",
-      "company": "Douglas Emmett Inc",
-      "insider": "Kaplan Jordan L",
-      "title": "Chairman and CEO",
-      "filed": "2026-12-09",
-      "value": 999735.0000000001,
-      "price": 9.140000343322754,
-      "score": 0.6448705261421738
+      "score": 0.623671497584541
     },
     {
       "ticker": "CAL",
@@ -50,7 +60,7 @@
       "filed": "2026-12-10",
       "value": 166189.59000000003,
       "price": 8.890000343322754,
-      "score": 0.6340384615384614
+      "score": 0.6198872785829307
     },
     {
       "ticker": "BORR",
@@ -60,27 +70,7 @@
       "filed": "2026-12-11",
       "value": 913000.0,
       "price": 4.28000020980835,
-      "score": 0.5705706256109481
-    },
-    {
-      "ticker": "BBW",
-      "company": "BUILD-A-BEAR WORKSHOP INC",
-      "insider": "Hurt J. Christopher",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-09",
-      "value": 243368.4,
-      "price": 20.170000076293945,
-      "score": 0.5540865358183518
-    },
-    {
-      "ticker": "LUMN",
-      "company": "Lumen Technologies, Inc.",
-      "insider": "Johnson Kathleen E",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-09",
-      "value": 201210.24,
-      "price": 4.269999980926514,
-      "score": 0.5373324536807961
+      "score": 0.5765393758839639
     }
   ]
 }
