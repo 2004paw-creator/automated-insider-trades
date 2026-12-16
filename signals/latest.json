@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:44:37+00:00",
+  "generated_at": "2026-12-16T19:52:33+00:00",
   "count": 7,
   "signals": [
     {
@@ -10,7 +10,7 @@
       "filed": "2026-12-15",
       "value": 596319.6578,
       "price": 124.12000274658203,
-      "score": 0.6812548151001541
+      "score": 0.6809394820295983
     },
     {
       "ticker": "SF",
@@ -30,17 +30,7 @@
       "filed": "2026-12-15",
       "value": 124773.2,
       "price": 7.019999980926514,
-      "score": 0.6576511941448382
-    },
-    {
-      "ticker": "CLF",
-      "company": "CLEVELAND-CLIFFS INC.",
-      "insider": "Goncalves Celso L Jr",
-      "title": "President and CFO",
-      "filed": "2026-12-10",
-      "value": 1104040.0,
-      "price": 10.84000015258789,
-      "score": 0.6539452495974235
+      "score": 0.6565869450317126
     },
     {
       "ticker": "BKV",
@@ -50,7 +40,7 @@
       "filed": "2026-12-10",
       "value": 501108.36000000004,
       "price": 11.510000228881836,
-      "score": 0.623671497584541
+      "score": 0.636634460547504
     },
     {
       "ticker": "CAL",
@@ -60,7 +50,17 @@
       "filed": "2026-12-10",
       "value": 166189.59000000003,
       "price": 8.890000343322754,
-      "score": 0.6198872785829307
+      "score": 0.6328502415458936
+    },
+    {
+      "ticker": "BH",
+      "company": "Biglari Holdings Inc.",
+      "insider": "BIGLARI, SARDAR",
+      "title": "Chairman and CEO",
+      "filed": "2026-12-15",
+      "value": 3982000.0,
+      "price": 396.9800109863281,
+      "score": 0.6208971987315011
     },
     {
       "ticker": "BORR",
