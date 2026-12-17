@@ -1,16 +1,36 @@
 {
-  "generated_at": "2026-12-16T19:52:33+00:00",
-  "count": 7,
+  "generated_at": "2026-12-17T16:17:31+00:00",
+  "count": 10,
   "signals": [
+    {
+      "ticker": "TEN",
+      "company": "TSAKOS ENERGY NAVIGATION LTD",
+      "insider": "TSAKOS NIKOLAOS",
+      "title": "Chief Executive Officer",
+      "filed": "2026-12-16",
+      "value": 425808.00000000006,
+      "price": 42.209999084472656,
+      "score": 0.7740013149589733
+    },
+    {
+      "ticker": "RBCAA",
+      "company": "REPUBLIC BANCORP INC /KY/",
+      "insider": "TRAGER STEVE",
+      "title": "EXECUTIVE CHAIR & CEO",
+      "filed": "2026-12-16",
+      "value": 46345350.98172,
+      "price": 77.77999877929688,
+      "score": 0.7404565011571639
+    },
     {
       "ticker": "TEAM",
       "company": "Atlassian Corp",
       "insider": "Cannon-Brookes Michael",
       "title": "CEO, Co-Founder",
-      "filed": "2026-12-15",
-      "value": 596319.6578,
-      "price": 124.12000274658203,
-      "score": 0.6809394820295983
+      "filed": "2026-12-16",
+      "value": 473726.62,
+      "price": 123.55999755859375,
+      "score": 0.6811832000841573
     },
     {
       "ticker": "SF",
@@ -20,37 +40,27 @@
       "filed": "2026-12-11",
       "value": 1000000.0,
       "price": 62.5099983215332,
-      "score": 0.6760244952002648
+      "score": 0.6625595238095239
     },
     {
-      "ticker": "AOMC",
-      "company": "ODYSSEY MARINE EXPLORATION INC",
-      "insider": "Justh Mark B",
-      "title": "CEO",
-      "filed": "2026-12-15",
-      "value": 124773.2,
-      "price": 7.019999980926514,
-      "score": 0.6565869450317126
+      "ticker": "CLF",
+      "company": "CLEVELAND-CLIFFS INC.",
+      "insider": "Goncalves Celso L Jr",
+      "title": "President and CFO",
+      "filed": "2026-12-16",
+      "value": 510874.99999999994,
+      "price": 10.170000076293945,
+      "score": 0.656771460130444
     },
     {
-      "ticker": "BKV",
-      "company": "BKV Corp",
-      "insider": "Kalnin Christopher P",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-10",
-      "value": 501108.36000000004,
-      "price": 11.510000228881836,
-      "score": 0.636634460547504
-    },
-    {
-      "ticker": "CAL",
-      "company": "CALERES INC",
-      "insider": "Schmidt John W",
-      "title": "President & CEO, Caleres",
-      "filed": "2026-12-10",
-      "value": 166189.59000000003,
-      "price": 8.890000343322754,
-      "score": 0.6328502415458936
+      "ticker": "CE",
+      "company": "Celanese Corp",
+      "insider": "Kyrish Chuck",
+      "title": "SVP & CFO",
+      "filed": "2026-12-16",
+      "value": 124515.00000000001,
+      "price": 40.459999084472656,
+      "score": 0.6362030822638334
     },
     {
       "ticker": "BH",
@@ -60,7 +70,27 @@
       "filed": "2026-12-15",
       "value": 3982000.0,
       "price": 396.9800109863281,
-      "score": 0.6208971987315011
+      "score": 0.6229723707664885
+    },
+    {
+      "ticker": "GAM",
+      "company": "GENERAL AMERICAN INVESTORS CO INC",
+      "insider": "Priest Jeffrey W",
+      "title": "President & CEO",
+      "filed": "2026-12-16",
+      "value": 107994.0,
+      "price": 52.7400016784668,
+      "score": 0.5827197033452556
+    },
+    {
+      "ticker": "INTR",
+      "company": "Inter & Co, Inc.",
+      "insider": "Horacio Stel Santiago",
+      "title": "Chief Financial Officer",
+      "filed": "2026-12-16",
+      "value": 150818.9067,
+      "price": 3.924999952316284,
+      "score": 0.5637931306543236
     },
     {
       "ticker": "BORR",
@@ -70,7 +100,7 @@
       "filed": "2026-12-11",
       "value": 913000.0,
       "price": 4.28000020980835,
-      "score": 0.5765393758839639
+      "score": 0.5511525974025974
     }
   ]
 }
