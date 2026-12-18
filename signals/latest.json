@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17T16:17:31+00:00",
-  "count": 10,
+  "generated_at": "2026-12-18T16:17:40+00:00",
+  "count": 9,
   "signals": [
     {
       "ticker": "TEN",
       "company": "TSAKOS ENERGY NAVIGATION LTD",
       "insider": "TSAKOS NIKOLAOS",
       "title": "Chief Executive Officer",
-      "filed": "2026-12-16",
-      "value": 425808.00000000006,
-      "price": 42.209999084472656,
-      "score": 0.7740013149589733
+      "filed": "2026-12-17",
+      "value": 414621.0,
+      "price": 41.150001525878906,
+      "score": 0.7679583333333333
     },
     {
       "ticker": "RBCAA",
@@ -20,27 +20,17 @@
       "filed": "2026-12-16",
       "value": 46345350.98172,
       "price": 77.77999877929688,
-      "score": 0.7404565011571639
+      "score": 0.7410797662193488
     },
     {
       "ticker": "TEAM",
       "company": "Atlassian Corp",
       "insider": "Cannon-Brookes Michael",
       "title": "CEO, Co-Founder",
-      "filed": "2026-12-16",
-      "value": 473726.62,
-      "price": 123.55999755859375,
-      "score": 0.6811832000841573
-    },
-    {
-      "ticker": "SF",
-      "company": "STIFEL FINANCIAL CORP",
-      "insider": "KRUSZEWSKI RONALD J",
-      "title": "Chief Executive Officer",
-      "filed": "2026-12-11",
-      "value": 1000000.0,
-      "price": 62.5099983215332,
-      "score": 0.6625595238095239
+      "filed": "2026-12-17",
+      "value": 344725.6974,
+      "price": 122.44999694824219,
+      "score": 0.6634652777777778
     },
     {
       "ticker": "CLF",
@@ -50,7 +40,7 @@
       "filed": "2026-12-16",
       "value": 510874.99999999994,
       "price": 10.170000076293945,
-      "score": 0.656771460130444
+      "score": 0.6607035186817731
     },
     {
       "ticker": "CE",
@@ -60,7 +50,7 @@
       "filed": "2026-12-16",
       "value": 124515.00000000001,
       "price": 40.459999084472656,
-      "score": 0.6362030822638334
+      "score": 0.6446414383822554
     },
     {
       "ticker": "BH",
@@ -70,17 +60,7 @@
       "filed": "2026-12-15",
       "value": 3982000.0,
       "price": 396.9800109863281,
-      "score": 0.6229723707664885
-    },
-    {
-      "ticker": "GAM",
-      "company": "GENERAL AMERICAN INVESTORS CO INC",
-      "insider": "Priest Jeffrey W",
-      "title": "President & CEO",
-      "filed": "2026-12-16",
-      "value": 107994.0,
-      "price": 52.7400016784668,
-      "score": 0.5827197033452556
+      "score": 0.62269260618371
     },
     {
       "ticker": "INTR",
@@ -90,17 +70,27 @@
       "filed": "2026-12-16",
       "value": 150818.9067,
       "price": 3.924999952316284,
-      "score": 0.5637931306543236
+      "score": 0.5765005822748991
     },
     {
-      "ticker": "BORR",
-      "company": "Borr Drilling Ltd",
-      "insider": "Vaaler Magnus",
-      "title": "Chief Financial Officer",
-      "filed": "2026-12-11",
-      "value": 913000.0,
-      "price": 4.28000020980835,
-      "score": 0.5511525974025974
+      "ticker": "LIF",
+      "company": "Life360, Inc.",
+      "insider": "Antonoff Lauren",
+      "title": "Chief Executive Officer",
+      "filed": "2026-12-17",
+      "value": 515700.00000000006,
+      "price": 34.599998474121094,
+      "score": 0.5534861111111111
+    },
+    {
+      "ticker": "IE",
+      "company": "Ivanhoe Electric Inc.",
+      "insider": "Melvin Joseph Taylor",
+      "title": "President and CEO",
+      "filed": "2026-12-17",
+      "value": 150317.1,
+      "price": 5.659999847412109,
+      "score": 0.5088125
     }
   ]
 }
