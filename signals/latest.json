@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T16:17:40+00:00",
-  "count": 9,
+  "generated_at": "2026-12-19T15:37:59+00:00",
+  "count": 10,
   "signals": [
     {
       "ticker": "TEN",
@@ -10,7 +10,7 @@
       "filed": "2026-12-17",
       "value": 414621.0,
       "price": 41.150001525878906,
-      "score": 0.7679583333333333
+      "score": 0.7727045177045178
     },
     {
       "ticker": "RBCAA",
@@ -19,18 +19,18 @@
       "title": "EXECUTIVE CHAIR & CEO",
       "filed": "2026-12-16",
       "value": 46345350.98172,
-      "price": 77.77999877929688,
-      "score": 0.7410797662193488
+      "price": 77.27320098876953,
+      "score": 0.732077676267817
     },
     {
       "ticker": "TEAM",
       "company": "Atlassian Corp",
       "insider": "Cannon-Brookes Michael",
       "title": "CEO, Co-Founder",
-      "filed": "2026-12-17",
-      "value": 344725.6974,
-      "price": 122.44999694824219,
-      "score": 0.6634652777777778
+      "filed": "2026-12-18",
+      "value": 312396.9306,
+      "price": 128.94000244140625,
+      "score": 0.6748108448928121
     },
     {
       "ticker": "CLF",
@@ -40,7 +40,7 @@
       "filed": "2026-12-16",
       "value": 510874.99999999994,
       "price": 10.170000076293945,
-      "score": 0.6607035186817731
+      "score": 0.6535861565791143
     },
     {
       "ticker": "CE",
@@ -50,7 +50,7 @@
       "filed": "2026-12-16",
       "value": 124515.00000000001,
       "price": 40.459999084472656,
-      "score": 0.6446414383822554
+      "score": 0.6276503616292348
     },
     {
       "ticker": "BH",
@@ -60,17 +60,17 @@
       "filed": "2026-12-15",
       "value": 3982000.0,
       "price": 396.9800109863281,
-      "score": 0.62269260618371
+      "score": 0.614862012987013
     },
     {
-      "ticker": "INTR",
-      "company": "Inter & Co, Inc.",
-      "insider": "Horacio Stel Santiago",
-      "title": "Chief Financial Officer",
-      "filed": "2026-12-16",
-      "value": 150818.9067,
-      "price": 3.924999952316284,
-      "score": 0.5765005822748991
+      "ticker": "BBCI",
+      "company": "Bradbury Capital Inc.",
+      "insider": "LOO SEE YUEN",
+      "title": "Chief Executive Officer",
+      "filed": "2026-12-18",
+      "value": 499998.0,
+      "price": 4.079999923706055,
+      "score": 0.6115384615384615
     },
     {
       "ticker": "LIF",
@@ -80,7 +80,17 @@
       "filed": "2026-12-17",
       "value": 515700.00000000006,
       "price": 34.599998474121094,
-      "score": 0.5534861111111111
+      "score": 0.5683943833943833
+    },
+    {
+      "ticker": "INTR",
+      "company": "Inter & Co, Inc.",
+      "insider": "Horacio Stel Santiago",
+      "title": "Chief Financial Officer",
+      "filed": "2026-12-16",
+      "value": 150818.9067,
+      "price": 3.924999952316284,
+      "score": 0.5681782134246922
     },
     {
       "ticker": "IE",
@@ -90,7 +100,7 @@
       "filed": "2026-12-17",
       "value": 150317.1,
       "price": 5.659999847412109,
-      "score": 0.5088125
+      "score": 0.5264255189255189
     }
   ]
 }
